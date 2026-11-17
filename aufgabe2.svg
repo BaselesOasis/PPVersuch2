@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1548" height="940" viewBox="0 0 1548 940">
+  <rect x="0" y="0" width="1548" height="940" fill="#ffffff"/>
+  <text x="18" y="36" fill="#0f172a" style="font:600 14px Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif">Aufgabe2</text>
+  <g>
+        <rect x="16" y="52" width="1516" height="34" fill="#ffffff" stroke="#475569" stroke-width="1.25"/>
+        <text x="26" y="73" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">n = 0</text>
+      </g><g>
+        <rect x="16" y="86" width="1516" height="140" fill="#f1f5f9" stroke="#475569" stroke-width="1.25"/>
+        
+        <g>
+        <rect x="36" y="86" width="1496" height="34" fill="#ffffff" stroke="#475569" stroke-width="1.25"/>
+        <text x="46" y="107" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">print &quot;offset angeben (1 - 25)&quot;</text>
+      </g><g>
+        <rect x="36" y="120" width="1496" height="76" fill="#ffffff" stroke="#475569" stroke-width="1.25"/>
+        <rect x="36" y="120" width="1496" height="42" fill="#f8fafc" stroke="#475569" stroke-width="1.25"/>
+        <line x1="36" y1="120" x2="680" y2="162" stroke="#475569" stroke-width="1.25"/>
+        <line x1="1532" y1="120" x2="680" y2="162" stroke="#475569" stroke-width="1.25"/>
+        <text x="729.5238095238096" y="135" text-anchor="middle" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">eingabe ist valide ganze zahl</text>
+        <text x="44" y="156" text-anchor="start" fill="#2563eb" style="font:600 10px Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif">true</text>
+        <text x="1524" y="156" text-anchor="end" fill="#64748b" style="font:600 10px Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif">false</text>
+        <g>
+        <rect x="36" y="162" width="644" height="34" fill="#ffffff" stroke="#475569" stroke-width="1.25"/>
+        <text x="46" y="183" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">n = lese ganze zahl</text>
+      </g>
+        <g>
+        <rect x="680" y="162" width="852" height="34" fill="#ffffff" stroke="#475569" stroke-width="1.25"/>
+        <text x="690" y="183" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">verwerfe ungültige eingabe</text>
+      </g>
+        <line x1="680" y1="162" x2="680" y2="196" stroke="#475569" stroke-width="1.25"/>
+      </g>
+        <text x="26" y="215.4" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">while: n &lt; 1 or n &gt; 25</text>
+      </g><g>
+        <rect x="16" y="226" width="1516" height="34" fill="#ffffff" stroke="#475569" stroke-width="1.25"/>
+        <text x="26" y="247" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">lese Zeilenumbruch (Puffer leeren)</text>
+      </g><g>
+        <rect x="16" y="260" width="1516" height="34" fill="#ffffff" stroke="#475569" stroke-width="1.25"/>
+        <text x="26" y="281" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">print &quot;gebe deinen String ein:&quot;</text>
+      </g><g>
+        <rect x="16" y="294" width="1516" height="34" fill="#ffffff" stroke="#475569" stroke-width="1.25"/>
+        <text x="26" y="315" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">input = new StringBuffer</text>
+      </g><g>
+        <rect x="16" y="328" width="1516" height="34" fill="#ffffff" stroke="#475569" stroke-width="1.25"/>
+        <text x="26" y="349" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">input append lese nächste zeile</text>
+      </g><g>
+        <rect x="16" y="362" width="1516" height="34" fill="#ffffff" stroke="#475569" stroke-width="1.25"/>
+        <text x="26" y="383" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">boolean decodeMode = false</text>
+      </g><g>
+        <rect x="16" y="396" width="1516" height="34" fill="#ffffff" stroke="#475569" stroke-width="1.25"/>
+        <text x="26" y="417" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">boolean isValid = false</text>
+      </g><g>
+        <rect x="16" y="430" width="1516" height="184" fill="#f1f5f9" stroke="#475569" stroke-width="1.25"/>
+        
+        <g>
+        <rect x="36" y="430" width="1496" height="34" fill="#ffffff" stroke="#475569" stroke-width="1.25"/>
+        <text x="46" y="451" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">print &quot;encode oder decode (e, d)&quot;</text>
+      </g><g>
+        <rect x="36" y="464" width="1496" height="120" fill="#ffffff" stroke="#475569" stroke-width="1.25"/>
+        <rect x="36" y="464" width="1496" height="52" fill="#f8fafc" stroke="#475569" stroke-width="1.25"/>
+        <line x1="36" y1="464" x2="1234" y2="494" stroke="#475569" stroke-width="1.25"/>
+        <line x1="1532" y1="464" x2="1234" y2="494" stroke="#475569" stroke-width="1.25"/>
+        <text x="1114" y="479" text-anchor="middle" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">erster char von lese string (kleingeschrieben)</text>
+        
+            <text x="343" y="509" text-anchor="middle" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">&apos;e&apos;</text>
+            <g>
+        <rect x="36" y="516" width="614" height="34" fill="#ffffff" stroke="#475569" stroke-width="1.25"/>
+        <text x="46" y="537" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">decodeMode = false</text>
+      </g><g>
+        <rect x="36" y="550" width="614" height="34" fill="#ffffff" stroke="#475569" stroke-width="1.25"/>
+        <text x="46" y="571" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">isValid = true</text>
+      </g><line x1="650" y1="479.37562604340565" x2="650" y2="584" stroke="#475569" stroke-width="1.25"/>
+            <text x="942" y="509" text-anchor="middle" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">&apos;d&apos;</text>
+            <g>
+        <rect x="650" y="516" width="584" height="34" fill="#ffffff" stroke="#475569" stroke-width="1.25"/>
+        <text x="660" y="537" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">decodeMode = true</text>
+      </g><g>
+        <rect x="650" y="550" width="584" height="34" fill="#ffffff" stroke="#475569" stroke-width="1.25"/>
+        <text x="660" y="571" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">isValid = true</text>
+      </g><line x1="1234" y1="494" x2="1234" y2="584" stroke="#475569" stroke-width="1.25"/>
+            <text x="1383" y="509" text-anchor="middle" fill="#64748b" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">default</text>
+            <rect x="1234" y="516" width="298" height="68" fill="#f8fafc" stroke="#475569" stroke-width="1"/>
+      </g>
+        <text x="26" y="603.4" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">while: isValid == false</text>
+      </g><g>
+        <rect x="16" y="614" width="1516" height="34" fill="#ffffff" stroke="#475569" stroke-width="1.25"/>
+        <text x="26" y="635" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">output = new StringBuffer</text>
+      </g><g>
+        <rect x="16" y="648" width="1516" height="208" fill="#f1f5f9" stroke="#475569" stroke-width="1.25"/>
+        <text x="26" y="667.4" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">for: i = 0 bis input länge - 1</text>
+        
+        <g>
+        <rect x="36" y="678" width="1496" height="34" fill="#ffffff" stroke="#475569" stroke-width="1.25"/>
+        <text x="46" y="699" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">currentChar = char of input at i</text>
+      </g><g>
+        <rect x="36" y="712" width="1496" height="144" fill="#ffffff" stroke="#475569" stroke-width="1.25"/>
+        <rect x="36" y="712" width="1496" height="50" fill="#f8fafc" stroke="#475569" stroke-width="1.25"/>
+        <line x1="36" y1="712" x2="1316" y2="736" stroke="#475569" stroke-width="1.25"/>
+        <line x1="1532" y1="712" x2="1316" y2="736" stroke="#475569" stroke-width="1.25"/>
+        <text x="957.5999999999999" y="724" text-anchor="middle" fill="#2563eb" style="font:600 10px Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif">if</text>
+        <text x="42" y="753" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">&apos;A&apos; &lt;= currentChar &lt;= &apos;Z&apos;</text><g>
+        <rect x="36" y="762" width="640" height="94" fill="#ffffff" stroke="#475569" stroke-width="1.25"/>
+        <rect x="36" y="762" width="640" height="42" fill="#f8fafc" stroke="#475569" stroke-width="1.25"/>
+        <line x1="36" y1="762" x2="356" y2="804" stroke="#475569" stroke-width="1.25"/>
+        <line x1="676" y1="762" x2="356" y2="804" stroke="#475569" stroke-width="1.25"/>
+        <text x="356" y="777" text-anchor="middle" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">decodeMode</text>
+        <text x="44" y="798" text-anchor="start" fill="#2563eb" style="font:600 10px Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif">true</text>
+        <text x="668" y="798" text-anchor="end" fill="#64748b" style="font:600 10px Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif">false</text>
+        <g>
+        <rect x="36" y="804" width="320" height="52" fill="#ffffff" stroke="#475569" stroke-width="1.25"/>
+        <text x="46" y="825" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">output append ((currentChar - &apos;A&apos;) +</text><text x="46" y="843" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">(26 - n)) % 26 + &apos;A&apos;</text>
+      </g>
+        <g>
+        <rect x="356" y="804" width="320" height="52" fill="#ffffff" stroke="#475569" stroke-width="1.25"/>
+        <text x="366" y="825" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">output append ((currentChar - &apos;A&apos;) +</text><text x="366" y="843" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">n) % 26 + &apos;A&apos;</text>
+      </g>
+        <line x1="356" y1="804" x2="356" y2="856" stroke="#475569" stroke-width="1.25"/>
+      </g><line x1="676" y1="724" x2="676" y2="856" stroke="#475569" stroke-width="1.25"/><text x="682" y="753" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">&apos;a&apos; &lt;= currentChar &lt;= &apos;z&apos;</text><g>
+        <rect x="676" y="762" width="640" height="94" fill="#ffffff" stroke="#475569" stroke-width="1.25"/>
+        <rect x="676" y="762" width="640" height="42" fill="#f8fafc" stroke="#475569" stroke-width="1.25"/>
+        <line x1="676" y1="762" x2="996" y2="804" stroke="#475569" stroke-width="1.25"/>
+        <line x1="1316" y1="762" x2="996" y2="804" stroke="#475569" stroke-width="1.25"/>
+        <text x="996" y="777" text-anchor="middle" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">decodeMode</text>
+        <text x="684" y="798" text-anchor="start" fill="#2563eb" style="font:600 10px Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif">true</text>
+        <text x="1308" y="798" text-anchor="end" fill="#64748b" style="font:600 10px Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif">false</text>
+        <g>
+        <rect x="676" y="804" width="320" height="52" fill="#ffffff" stroke="#475569" stroke-width="1.25"/>
+        <text x="686" y="825" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">output append ((currentChar - &apos;a&apos;) +</text><text x="686" y="843" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">(26 - n)) % 26 + &apos;a&apos;</text>
+      </g>
+        <g>
+        <rect x="996" y="804" width="320" height="52" fill="#ffffff" stroke="#475569" stroke-width="1.25"/>
+        <text x="1006" y="825" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">output append ((currentChar - &apos;a&apos;) +</text><text x="1006" y="843" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">n) % 26 + &apos;a&apos;</text>
+      </g>
+        <line x1="996" y1="804" x2="996" y2="856" stroke="#475569" stroke-width="1.25"/>
+      </g><line x1="1316" y1="736" x2="1316" y2="856" stroke="#475569" stroke-width="1.25"/><text x="1424" y="753" text-anchor="middle" fill="#64748b" style="font:600 10px Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif">else</text><g>
+        <rect x="1316" y="762" width="216" height="94" fill="#ffffff" stroke="#475569" stroke-width="1.25"/>
+        <text x="1326" y="783" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">output append currentChar</text>
+      </g>
+      </g>
+      </g><g>
+        <rect x="16" y="856" width="1516" height="34" fill="#ffffff" stroke="#475569" stroke-width="1.25"/>
+        <text x="26" y="877" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">print &quot;input: &quot; + input</text>
+      </g><g>
+        <rect x="16" y="890" width="1516" height="34" fill="#ffffff" stroke="#475569" stroke-width="1.25"/>
+        <text x="26" y="911" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">print &quot;output: &quot; + output</text>
+      </g>
+  <rect x="16" y="52" width="1516" height="872" fill="none" stroke="#1e293b" stroke-width="1.75"/>
+</svg>
