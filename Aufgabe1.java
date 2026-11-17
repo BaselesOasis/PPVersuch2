@@ -12,6 +12,8 @@ public class Aufgabe1 {
                 System.out.println("gebe Portnummer ein:");
                 if(scanner.hasNextInt()){
                     portNumber = scanner.nextInt();
+                } else {
+                    scanner.next();
                 }
             } while(portNumber < 0 || portNumber > 65535);
 
