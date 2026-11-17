@@ -1,3 +1,4 @@
+package Aufgabe2;
 import java.util.Scanner;
 
 public class Aufgabe2 {

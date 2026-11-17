@@ -1,3 +1,4 @@
+package Aufgabe3;
 public class Aufgabe32 {
 
     public static void main(String[] args) {
