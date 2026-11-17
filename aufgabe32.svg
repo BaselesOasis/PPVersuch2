@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="379" height="285" viewBox="0 0 379 285">
+  <rect x="0" y="0" width="379" height="285" fill="#ffffff"/>
+  <text x="18" y="36" fill="#0f172a" style="font:600 14px Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif">Aufgabe32</text>
+  <g>
+        <rect x="16" y="52" width="347" height="217" fill="#f1f5f9" stroke="#475569" stroke-width="1.25"/>
+        <text x="26" y="71.4" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">for: i 0 - 9</text>
+        
+        <g>
+        <rect x="36" y="82" width="327" height="187" fill="#f1f5f9" stroke="#475569" stroke-width="1.25"/>
+        <text x="46" y="101.4" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">for: j 0 - 9</text>
+        
+        <g>
+        <rect x="56" y="112" width="307" height="34" fill="#ffffff" stroke="#475569" stroke-width="1.25"/>
+        <text x="66" y="133" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">num = (i *10) + j</text>
+      </g><g>
+        <rect x="56" y="146" width="307" height="123" fill="#ffffff" stroke="#475569" stroke-width="1.25"/>
+        <rect x="56" y="146" width="307" height="89" fill="#f8fafc" stroke="#475569" stroke-width="1.25"/>
+        <line x1="56" y1="146" x2="210" y2="235" stroke="#475569" stroke-width="1.25"/>
+        <line x1="363" y1="146" x2="210" y2="235" stroke="#475569" stroke-width="1.25"/>
+        <text x="209.72471910112358" y="161" text-anchor="middle" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">i == 7 or j == 7 or</text><text x="209.72471910112358" y="179" text-anchor="middle" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">num%7 == 0</text>
+        <text x="64" y="229" text-anchor="start" fill="#2563eb" style="font:600 10px Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif">true</text>
+        <text x="355" y="229" text-anchor="end" fill="#64748b" style="font:600 10px Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif">false</text>
+        <g>
+        <rect x="56" y="235" width="154" height="34" fill="#ffffff" stroke="#475569" stroke-width="1.25"/>
+        <text x="66" y="256" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">print &quot;bumm&quot;</text>
+      </g>
+        <g>
+        <rect x="210" y="235" width="153" height="34" fill="#ffffff" stroke="#475569" stroke-width="1.25"/>
+        <text x="220" y="256" text-anchor="start" fill="#0f172a" style="font:13px &quot;JetBrains Mono&quot;, &quot;Fira Code&quot;, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">print num</text>
+      </g>
+        <line x1="210" y1="235" x2="210" y2="269" stroke="#475569" stroke-width="1.25"/>
+      </g>
+      </g>
+      </g>
+  <rect x="16" y="52" width="347" height="217" fill="none" stroke="#1e293b" stroke-width="1.75"/>
+</svg>
