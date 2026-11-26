@@ -1,0 +1,22 @@
+
+public class Aufgabe4 {
+
+    public static void main(String[] args) {
+        double x1 = 2.0;
+        double x2 = 4.0;
+        double step = 0.1;
+
+        for(double x = x1; x <= x2 + 1e-9; x = x + step) { // nur x <= x2 würde nicht funktionieren da 3.9d + 0.1d >= 4.0d sind . daher ein wenig toleranz.
+            double y = 20*x*x-100*x+129.5;
+            int yQuant = (int) y;
+
+            System.out.printf("x: %.2f ; ", x);
+            System.out.printf("y: %.2f ; ", y);
+            System.out.printf("yq: %d ; \n", yQuant);
+
+            if(Math.abs(x - 2.5) < 1e-9){ // wir treffen nie genau 2.5 auch wenn es in der konsole stehet daher minimal tolleranz.
+                System.out.println("Minimum!");
+            }
+        }
+    }
+}
