@@ -6,7 +6,8 @@ public class Aufgabe4 {
         double x2 = 4.0;
         double step = 0.1;
 
-        for(double x = x1; x <= x2 + 1e-9; x = x + step) { // nur x <= x2 würde nicht funktionieren da 3.9d + 0.1d >= 4.0d sind . daher ein wenig toleranz.
+        for(double x = x1; x <= x2 + 1e-9; x = x + step) { // nur x <= x2 würde nicht funktionieren da 3.9d + 0.1d ~ 4.0 ist aber nicht genau.daher ein wenig toleranz.
+            // setzen y für diesen loop
             double y = 20*x*x-100*x+129.5;
             int yQuant = (int) y;
 

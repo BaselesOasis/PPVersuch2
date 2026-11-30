@@ -16,15 +16,13 @@ public class Aufgabe1 {
                     // check if the input is a valid int
                     portNumber = scanner.nextInt();
                 } else {
-                    // sonst input "wegwerfen" ohne das endloos loop
+                    // nächster input (ohen scanner.next() ist in einem endlos loop.)
                     scanner.next();
                 }
             } while(portNumber < 0 || portNumber > 65535);
 
-            // check ob port bekannt
             if(portNumber <= 1023) {
                 System.out.println("typ: well-known");
-                //bekannte ports zuweisen
                 switch (portNumber) {
                 	case 21:
                         System.out.println("Dienst: FTP");
@@ -45,7 +43,6 @@ public class Aufgabe1 {
                         System.out.println("Dienst: Sonstiger Dienst");
                 		break;
                 }
-            // check ob registierter port
             } else if(portNumber < 49152) {
                 System.out.println("typ: registered");
             // ansonsten dynamic
@@ -55,7 +52,7 @@ public class Aufgabe1 {
 
             // check ob user weiter machen möchte
             System.out.println("möchten sie eine weiter Portnummer einsehen? (j/n)");
-            // nicht case sensitive, default ist 'j'
+            // nicht case sensitive, default ist yes
             if(scanner.next().toUpperCase().charAt(0) == 'N') { // erlaubt auch nein als antwort oder no.
                 stopSignal = true;
             }

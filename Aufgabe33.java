@@ -7,24 +7,24 @@ public class Aufgabe33 {
         Scanner scanner = new Scanner(System.in);
         int x1 = 0;
         int x2 = 0;
-        int t = 0;
+        int teiler = 0;
 
         boolean isValidx1 = false;
-        do{
+        do{ // loop bis wir eine valide zahl gefunden haben
             System.out.println("erste zahl eingeben (>0):");
-            if(scanner.hasNextInt()){
-                int tmp = scanner.nextInt();
+            if(scanner.hasNextInt()){ // check ob wir einen validen int im input finden
+                int tmp = scanner.nextInt(); // wenn ja dan lesen wir ihn ein
                 if(tmp > 0){
                     x1 = tmp;
                     isValidx1 = true;
                 }
             } else {
-                scanner.next();
+                scanner.next(); // "next" um weiter eingabe zu bekommen ansonsten inf loop
             }
         }while(!isValidx1);
 
         boolean isValidx2 = false;
-        do{
+        do{ // loop bis wir eine valide zahl haben
             System.out.println("letzte zahl eingeben (> erste zahl):");
             if(scanner.hasNextInt()){
                 int tmp = scanner.nextInt();
@@ -33,7 +33,7 @@ public class Aufgabe33 {
                     isValidx2 = true;
                 }
             } else {
-                scanner.next();
+                scanner.next(); // "next" um weiter eingabe zu bekommen ansonsten inf loop
             }
         }while(!isValidx2);
 
@@ -43,7 +43,7 @@ public class Aufgabe33 {
             if(scanner.hasNextInt()){
                 int tmp = scanner.nextInt();
                 if(tmp < 9 && tmp > 2){
-                    t = tmp;
+                    teiler = tmp;
                     isValidt = true;
                 }
             } else {
@@ -52,20 +52,20 @@ public class Aufgabe33 {
         }while(!isValidt);
 
         for(int i = x1; i <= x2; i++){
-            if(i % t == 0){
+            if(i % teiler == 0){ // basic check auf teilbarkeit
                 System.out.println("bumm");
             } else {
                 int n = i;
-                boolean foundt = false;
-                while (n > 0 && !foundt) {
-                    if(n % 10 == t) {
+                boolean foundTeiler = false;
+                while (n > 0 && !foundTeiler) { // wäherend wir unseren teiler nicht gefunden haben und >0
+                    if(n % 10 == teiler) { // mod 10 um alles bis letzte ziffer los zu werden um zu schauen ob es teiler ist
                         System.out.println("bumm");
-                        foundt = true;
-                    } else {
+                        foundTeiler = true;
+                    } else { // wenn nicht dann werden wir die letzte stelle los und wiederholen (mit int wird auto gegen null gerundet)
                         n = n / 10;
                     }
                 }
-                if(!foundt) {
+                if(!foundTeiler) {
                     System.out.println(i);
                 }
             }
