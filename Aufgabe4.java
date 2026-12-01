@@ -2,15 +2,15 @@
 public class Aufgabe4 {
 
     public static void main(String[] args) {
-        double x1 = 2.0;
-        double x2 = 4.0;
-        double step = 0.1;
+        int x1 = 20; // untereschranke *10
+        int x2 = 40; // ober scharanke *10
+        int step = 1; // step breite *10
 
         System.out.println("");
 
         // funktioniert nur mit 1. nachkomma stelle.
-        // die grenz werte siend einafch 10x die werte von oben
-        for(int x = (int)(x1 * 10); x <= (int)(x2 * 10); x = x + (int)(step * 10)){
+        // für 2 nachkommestellen *100...
+        for(int x = x1; x <= x2; x = x + step){
             double xDouble = (double)x/10;
             double y = 20*xDouble*xDouble-100*xDouble+129.5;
             int yQuant = (int) y;
@@ -19,7 +19,7 @@ public class Aufgabe4 {
             System.out.printf("y: %.2f | ", y);
             System.out.printf("yq: %d | \n", yQuant);
 
-            if( x == 25){ // wir treffen nie genau 2.5 auch wenn es in der konsole stehet daher minimal tolleranz.
+            if( x == 25){
                 System.out.println("Minimum!");
             }
         }
