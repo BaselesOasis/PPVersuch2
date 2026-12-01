@@ -11,7 +11,7 @@ public class Aufgabe1 {
 
             // loop til valid port number
             do {
-                System.out.println("gebe Portnummer ein:");
+                System.out.println("Bitte Portnummer eingeben:");
                 if(scanner.hasNextInt()){
                     // check if the input is a valid int
                     portNumber = scanner.nextInt();
@@ -51,8 +51,8 @@ public class Aufgabe1 {
             }
 
             // check ob user weiter machen möchte
-            System.out.println("möchten sie eine weiter Portnummer einsehen? (j/n)");
-            // nicht case sensitive, default ist yes
+            System.out.println("möchten sie eine weitere Portnummer einsehen? (j/n)");
+            // nicht case sensitive, alles auqen N oder n wird als ja gewertet.
             if(scanner.next().toUpperCase().charAt(0) == 'N') { // erlaubt auch nein als antwort oder no.
                 stopSignal = true;
             }
